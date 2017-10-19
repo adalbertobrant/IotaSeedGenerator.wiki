@@ -5,3 +5,9 @@ Usage: Run the program using codeblocks or terminal using gcc.
 IotaSeedGenerator will do a seed in the range between 30 and 81 included character.
 
 The file generated should be in the same directory as the executable IotaSeedGenerator file.
+
+
+=========================================================================================
+Instructions for Windows - (need some help here)
+
+Instructions for Linux (need some help here)
